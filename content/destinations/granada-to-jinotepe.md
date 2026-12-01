@@ -15,7 +15,7 @@ Terminal de buses a Jinotepe, frente al Portón principal del mercado municipal 
 <!-- 写真と地図どちらも表示する場合 -->
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/mercado.jpeg" class="stop-image" alt="terminal de bus a jinotepe">
+    <img src="/images/stops/mercado.webp" class="stop-image" alt="terminal de bus a jinotepe">
   </div>
 
   <div class="map-wrap">

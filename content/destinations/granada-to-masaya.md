@@ -15,7 +15,7 @@ Terminal de buses a Masaya, frente al Portón principal del mercado municipal 1c
 <!-- 写真と地図どちらも表示する場合 -->
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/terminal-a-mercado-masaya.jpeg" class="stop-image" alt="terminal de bus a Mercado Masaya">
+    <img src="/images/stops/terminal-a-mercado-masaya.webp" class="stop-image" alt="terminal de bus a Mercado Masaya">
   </div>
 
   <div class="map-wrap">
@@ -83,7 +83,7 @@ Terminal de buses a Managua Masaya, Parqueo Colón
 <!-- 写真と地図どちらも表示する場合 -->
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/parqueo-colon.jpeg" class="stop-image" alt="parqueo colon">
+    <img src="/images/stops/parqueo-colon.webp" class="stop-image" alt="parqueo colon">
   </div>
 
   <div class="map-wrap">
@@ -147,7 +147,7 @@ Terminal de buses contigua al asilo de ancianos
 <!-- 写真と地図どちらも表示する場合 -->
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/acilo-de-ancianos.jpeg" class="stop-image" alt="terminal contigua acilo de ancianos">
+    <img src="/images/stops/acilo-de-ancianos.webp" class="stop-image" alt="terminal contigua acilo de ancianos">
   </div>
 
   <div class="map-wrap">

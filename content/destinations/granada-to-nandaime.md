@@ -14,7 +14,7 @@ Terminal de Maxi Pali
 <!-- 写真と地図どちらも表示する場合 -->
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/maxi-pali.jpeg" class="stop-image" alt="Terminal de maxi pali">
+    <img src="/images/stops/maxi-pali.webp" class="stop-image" alt="Terminal de maxi pali">
   </div>
 
   <div class="map-wrap">
@@ -65,7 +65,7 @@ Terminal de Maxi Pali
 <!-- 写真と地図どちらも表示する場合 -->
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/maxi-pali.jpeg" class="stop-image" alt="Terminal de maxi pali">
+    <img src="/images/stops/maxi-pali.webp" class="stop-image" alt="Terminal de maxi pali">
   </div>
 
   <div class="map-wrap">

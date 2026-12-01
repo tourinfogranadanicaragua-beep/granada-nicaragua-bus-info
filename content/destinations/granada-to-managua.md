@@ -13,7 +13,7 @@ Terminal de buses a Managua, Parqueo Colón
 
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/parqueo-colon.jpeg" class="stop-image" alt="parqueo-colon">
+    <img src="/images/stops/parqueo-colon.webp" class="stop-image" alt="parqueo-colon">
   </div>
 
   <div class="map-wrap">
@@ -54,7 +54,7 @@ La nueva terminal de la UCA
 <!-- 写真と地図どちらも表示する場合 -->
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/UCA.jpeg" class="stop-image" alt="terminal de uca">
+    <img src="/images/stops/UCA.webp" class="stop-image" alt="terminal de uca">
   </div>
 
   <div class="map-wrap">
@@ -81,7 +81,7 @@ Terminal de buses contigua al asilo de ancianos
 
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/acilo-de-ancianos.jpeg" class="stop-image" alt="terminal contigua acili de ancianos">
+    <img src="/images/stops/acilo-de-ancianos.webp" class="stop-image" alt="terminal contigua acili de ancianos">
   </div>
 
   <div class="map-wrap">
@@ -142,7 +142,7 @@ Terminal del Puente Resbalón
 
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/puente-resbalon.jpeg" class="stop-image" alt="terminal del puente resbalon">
+    <img src="/images/stops/puente-resbalon.webp" class="stop-image" alt="terminal del puente resbalon">
   </div>
 
   <div class="map-wrap">

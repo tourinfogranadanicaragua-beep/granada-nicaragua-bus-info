@@ -15,7 +15,7 @@ Terminal de la malecón, frente al rotulo del Paseo Gran Sultana
 <!-- 写真と地図どちらも表示する場合 -->
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/malecon.jpeg" class="stop-image" alt="terminal de la malecon">
+    <img src="/images/stops/malecon.webp" class="stop-image" alt="terminal de la malecon">
   </div>
 
   <div class="map-wrap">

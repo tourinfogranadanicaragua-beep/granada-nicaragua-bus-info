@@ -7,7 +7,7 @@
             {{- $img = resources.Get .imageUrl }}
         {{- end }}
         {{- if $img }}
-            {{- $processableFormats := (slice "jpg" "jpeg" "png" "tif" "bmp" "gif") -}}
+            {{- $processableFormats := (slice "webp" "webp" "png" "tif" "bmp" "gif") -}}
             {{- if hugo.IsExtended -}}
                 {{- $processableFormats = $processableFormats | append "webp" -}}
             {{- end -}}

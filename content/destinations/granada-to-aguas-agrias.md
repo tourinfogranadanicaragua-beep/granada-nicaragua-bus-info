@@ -14,7 +14,7 @@ Terminal de Maxi Pali
 <!-- 写真と地図どちらも表示する場合 -->
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/maxi-pali.jpeg" class="stop-image" alt="Terminal de maxi pali">
+    <img src="/images/stops/maxi-pali.webp" class="stop-image" alt="Terminal de maxi pali">
   </div>
 
   <div class="map-wrap">
@@ -58,7 +58,7 @@ Parada de Monte Verde
 <!-- 写真と地図どちらも表示する場合 -->
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/monte-verde.jpeg" class="stop-image" alt="parada de monte verde">
+    <img src="/images/stops/monte-verde.webp" class="stop-image" alt="parada de monte verde">
   </div>
 
   <div class="map-wrap">
@@ -86,7 +86,7 @@ Terminal de Maxi Pali
 <!-- 写真と地図どちらも表示する場合 -->
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/maxi-pali.jpeg" class="stop-image" alt="Terminal de maxi pali">
+    <img src="/images/stops/maxi-pali.webp" class="stop-image" alt="Terminal de maxi pali">
   </div>
 
   <div class="map-wrap">
@@ -129,7 +129,7 @@ Parada de Monte Verde
 <!-- 写真と地図どちらも表示する場合 -->
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/monte-verde.jpeg" class="stop-image" alt="parada de monte verde">
+    <img src="/images/stops/monte-verde.webp" class="stop-image" alt="parada de monte verde">
   </div>
 
   <div class="map-wrap">

@@ -15,7 +15,7 @@ Terminal de buses a Malacatoya, frente al Portón principal del mercado municipa
 <!-- 写真と地図どちらも表示する場合 -->
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/mercado.jpeg" class="stop-image" alt="terminal de bus a Malacatoya">
+    <img src="/images/stops/mercado.webp" class="stop-image" alt="terminal de bus a Malacatoya">
   </div>
 
   <div class="map-wrap">

@@ -5,7 +5,7 @@ description: "Información sobre los buses de Granada, Nicaragua. Horarios, ruta
 layout: "home"
 ---
 
-<img src="/images/granada-bus.jpg" class="hero-image" alt="Granada Bus">
+<img src="/images/granada-bus.webp" class="hero-image" alt="Granada Bus">
 
 <div class="hero-section">
   <div class="hero-overlay">
@@ -35,7 +35,7 @@ Antes de viajar, se recomienda confirmar la información directamente en la para
 
 ### [Reserva Natural Volcán Mombacho](/destinations/granada-to-mombacho/)
 
-<img src="/images/destinations/mombacho.jpg"
+<img src="/images/destinations/mombacho.webp"
 class="destination-image"
 alt="mombacho">
 
@@ -53,7 +53,7 @@ Ver buses de Granada a Volcán Mombacho
 
 ### [Reserva Natural Rio Manares de Aguas Agrias](/destinations/granada-to-aguas-agrias/)
 
-<img src="/images/destinations/aguas-agrias.jpg"
+<img src="/images/destinations/aguas-agrias.webp"
 class="destination-image"
 alt="aguas-agrias">
 
@@ -71,7 +71,7 @@ Ver buses de Granada a Aguas Agrias
 
 ### [Mirador de Catarina (Masaya)](/destinations/granada-to-catarina/)
 
-<img src="/images/destinations/catarina.jpeg"
+<img src="/images/destinations/catarina.webp"
 class="destination-image"
 alt="catarina">
 
@@ -90,7 +90,7 @@ Ver buses de Granada a Catarina
 
 ### [Reserva Natural Laguna de Apoyo](/destinations/granada-to-laguna-apoyo/)
 
-<img src="/images/destinations/laguna-apoyo.jpeg"
+<img src="/images/destinations/laguna-apoyo.webp"
 class="destination-image"
 alt="laguna-apoyo">
 
@@ -119,7 +119,7 @@ Ver buses de Granada - Laguna de Apoyo
 
 ### [Managua](/destinations/granada-to-managua/)
 
-<img src="/images/destinations/managua.jpeg"
+<img src="/images/destinations/managua.webp"
 class="destination-image"
 alt="Managua">
 
@@ -137,7 +137,7 @@ Ver buses de Granada a Managua
 
 ### [Masaya](/destinations/granada-to-masaya/)
 
-<img src="/images/destinations/masaya.jpeg"
+<img src="/images/destinations/masaya.webp"
 class="destination-image"
 alt="masaya">
 
@@ -155,7 +155,7 @@ Ver buses de Granada a Masaya
 
 ### [Rivas](/destinations/granada-to-rivas/)
 
-<img src="/images/destinations/rivas.jpg"
+<img src="/images/destinations/rivas.webp"
 class="destination-image"
 alt="rivas">
 
@@ -173,7 +173,7 @@ Ver buses de Granada a Rivas
 
 ### [San Carlos (Rio San Juan)](/destinations/granada-to-san-carlos/)
 
-<img src="/images/destinations/san-carlos.jpeg"
+<img src="/images/destinations/san-carlos.webp"
 class="destination-image"
 alt="san-carlos">
 
@@ -189,7 +189,7 @@ Ver buses de Granada a San Carlos
 
 ### [Nandaime (Granada)](/destinations/granada-to-nandaime/)
 
-<img src="/images/destinations/nandaime.jpg"
+<img src="/images/destinations/nandaime.webp"
 class="destination-image"
 alt="nandaime">
 
@@ -205,7 +205,7 @@ Ver buses de Granada a Nandaime
 
 ### [Diriá / Diriomo (Granada), Niquinohomo (Masaya)](/destinations/granada-to-niquinohomo/)
 
-<img src="/images/destinations/diriomo.jpeg"
+<img src="/images/destinations/diriomo.webp"
 class="destination-image"
 alt="diriomo">
 
@@ -220,7 +220,7 @@ Pueblos tradicionales cerca de Granada, conocidos por su ambiente local, artesan
 
 ### [Jinotepe (Carazo)](/destinations/granada-to-jinotepe/)
 
-<img src="/images/destinations/Jinotepe.jpeg"
+<img src="/images/destinations/Jinotepe.webp"
 class="destination-image"
 alt="Jinotepe">
 
@@ -236,7 +236,7 @@ Ver buses de Granada a Jinotepe
 
 ### [Malacatoya (Granada)](/destinations/granada-to-Malacatoya/)
 
-<img src="/images/destinations/malacatoya.jpg"
+<img src="/images/destinations/malacatoya.webp"
 class="destination-image"
 alt="malacatoya">
 

@@ -406,7 +406,7 @@ h1, h2, h3 {
 /* HERO SECTION */
 
 .hero-section {
-  background-image: url('/images/granada-hero.jpg');
+  background-image: url('/images/granada-hero.webp');
   background-size: cover;
   background-position: center;
   border-radius: 18px;

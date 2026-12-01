@@ -13,7 +13,7 @@ Terminal de Maxi Palí
 
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/maxi-pali.jpeg" class="stop-image" alt="maxi-pali">
+    <img src="/images/stops/maxi-pali.webp" class="stop-image" alt="maxi-pali">
   </div>
 
   <div class="map-wrap">
@@ -55,7 +55,7 @@ Parada del empalme del Guanacaste
 
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/guanacaste.jpeg" class="stop-image" alt="guanacaste">
+    <img src="/images/stops/guanacaste.webp" class="stop-image" alt="guanacaste">
   </div>
 
   <div class="map-wrap">
@@ -82,7 +82,7 @@ Terminal de Maxi Palí
 
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/maxi-pali.jpeg" class="stop-image" alt="maxi-pali">
+    <img src="/images/stops/maxi-pali.webp" class="stop-image" alt="maxi-pali">
   </div>
 
   <div class="map-wrap">
@@ -125,7 +125,7 @@ Parada del empalme del Guanacaste
 
 <div class="image-map">
   <div class="image-wrap">
-    <img src="/images/stops/guanacaste.jpeg" class="stop-image" alt="guanacaste">
+    <img src="/images/stops/guanacaste.webp" class="stop-image" alt="guanacaste">
   </div>
 
   <div class="map-wrap">
